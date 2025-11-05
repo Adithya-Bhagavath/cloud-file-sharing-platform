@@ -14,4 +14,4 @@ const connectDB = async () => {
 };
 
 console.log("🟡 Trying to connect to MongoDB...");
-connectDB();
+module.exports = connectDB;
